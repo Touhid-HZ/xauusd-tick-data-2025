@@ -6,7 +6,10 @@ If you need high-resolution gold data for backtesting, quantitative research, ma
 
 ![XAUUSD 2025 daily close](charts/XAUUSD_2025_daily_close.png)
 
-> **Looking for 2024 data?** The companion repository
+> **Looking for 2023 data?** The companion repository
+> **[Touhid-HZ/xauusd-tick-data-2023](https://github.com/Touhid-HZ/xauusd-tick-data-2023)**
+> covers the complete 2023 calendar year — the March banking scare and the December
+> all-time high. **Looking for 2024 data?** The companion repository
 > **[Touhid-HZ/xauusd-tick-data-2024](https://github.com/Touhid-HZ/xauusd-tick-data-2024)**
 > covers the complete 2024 calendar year — 56,217,145 ticks in 53 weekly files: gold's breakout year.
 > **Looking for 2026?** [Touhid-HZ/xauusd-tick-data-2026](https://github.com/Touhid-HZ/xauusd-tick-data-2026)
@@ -237,7 +240,7 @@ Yes — the repository (data + scripts) is usable under the MIT license for rese
 One row per quote update of the market — every change of best bid/ask. Compared to 1-minute bars (≈ 100k rows/year) this dataset has **71.4 million rows for 2025**, capturing every intra-second move, spread widening and microstructure detail.
 
 **Which period is covered?**
-The complete calendar year **2025** — January 1 through December 31, 71,403,972 ticks, 312 trading days. The dataset is final and will not change. For 2026, see the companion repo [xauusd-tick-data-2026](https://github.com/Touhid-HZ/xauusd-tick-data-2026).
+The complete calendar year **2025** — January 1 through December 31, 71,403,972 ticks, 312 trading days. The dataset is final and will not change. For other years, see the companion repos [xauusd-tick-data-2023](https://github.com/Touhid-HZ/xauusd-tick-data-2023), [xauusd-tick-data-2024](https://github.com/Touhid-HZ/xauusd-tick-data-2024) and [xauusd-tick-data-2026](https://github.com/Touhid-HZ/xauusd-tick-data-2026).
 
 **What timezone are the timestamps in?**
 UTC (GMT), including milliseconds. The daily OHLCV file uses UTC dates too (the trading day ends at ~22:00 UTC when spot gold pauses for the daily break).
@@ -277,6 +280,7 @@ Row-by-row cross-validation against dukascopy-node plus a full integrity sweep o
 
 ## Related repositories
 
+- **[xauusd-tick-data-2023](https://github.com/Touhid-HZ/xauusd-tick-data-2023)** — the same dataset for 2023: the banking-scare year that ended with a fresh all-time high in December, complete and immutable.
 - **[xauusd-tick-data-2024](https://github.com/Touhid-HZ/xauusd-tick-data-2024)** — the same dataset for 2024 (56,217,145 ticks): gold's breakout year, complete and immutable.
 - **[xauusd-tick-data-2026](https://github.com/Touhid-HZ/xauusd-tick-data-2026)** — the same dataset for 2026 (78.9M+ ticks so far), auto-updated every week via GitHub Actions.
 
